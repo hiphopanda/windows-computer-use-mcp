@@ -2,11 +2,15 @@
   "name": "windows-computer-use-mcp",
   "version": "0.1.0",
   "description": "Windows Computer Use MCP Server — control mouse, keyboard, screenshot, clipboard, and apps via MCP protocol",
+  "mcpName": "io.github.hiphopanda/windows-computer-use-mcp",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
     "windows-computer-use-mcp": "dist/index.js"
   },
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "bun build src/index.ts --outdir dist --target bun",
     "dev": "bun run src/index.ts",
@@ -20,7 +24,13 @@
     "claude",
     "ai"
   ],
+  "author": "hiphopanda",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hiphopanda/windows-computer-use-mcp.git"
+  },
+  "homepage": "https://github.com/hiphopanda/windows-computer-use-mcp",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.1"
   },
